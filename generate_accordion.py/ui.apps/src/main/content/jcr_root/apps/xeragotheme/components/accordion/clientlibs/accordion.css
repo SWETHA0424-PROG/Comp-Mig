@@ -1,0 +1,5 @@
+.accordion { border: 1px solid #ccc; border-radius: 6px; }
+.accordion-item { margin-bottom: 8px; }
+.accordion-trigger { width: 100%; padding: 10px; font-weight: bold; cursor: pointer; background: #f5f5f5; border: none; text-align: left; }
+.accordion-content { display: none; padding: 10px; border-top: 1px solid #ddd; }
+.accordion-item.active .accordion-content { display: block; }

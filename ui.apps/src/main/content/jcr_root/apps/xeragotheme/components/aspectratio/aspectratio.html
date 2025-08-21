@@ -1,0 +1,8 @@
+<sly data-sly-use.model="com.theme.xerago.core.models.AspectRatioModel"></sly>
+
+<div class="cmp-aspectratio w-full max-w-lg ${model.customClass @ context='text'}"
+     style="--ratio:${model.ratio @ context='text'}">
+  <img src="${model.imagePath @ context='uri'}"
+       alt="${model.altText @ context='text'}"
+       class="cmp-aspectratio__img"/>
+</div>

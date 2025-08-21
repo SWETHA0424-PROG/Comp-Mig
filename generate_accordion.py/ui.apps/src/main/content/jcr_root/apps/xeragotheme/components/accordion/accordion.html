@@ -1,0 +1,11 @@
+<sly data-sly-use.model="com.xerago.core.models.Accordion"/>
+
+<div class="accordion" data-sly-list.item="${model.items}">
+    <div class="accordion-item">
+        <button class="accordion-trigger">${item.title}</button>
+        <div class="accordion-content">${item.content}</div>
+    </div>
+</div>
+
+<sly data-sly-use.clientLib="${'com.adobe.granite.ui.clientlibs.HtmlLibraryManager'}"
+     data-sly-call="${clientLib.include @ categories='xeragotheme.accordion'}"/>

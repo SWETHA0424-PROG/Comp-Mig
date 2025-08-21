@@ -1,0 +1,6 @@
+<!-- badge.html - HTL for AEM Badge component -->
+<sly data-sly-use.model="com.theme.xerago.core.models.BadgeModel"></sly>
+<div class="badge badge-${model.variant @ context='text'} ${model.customClass @ context='text'}">
+  <i data-sly-test="${model.icon @ context='text'}" class="${model.icon @ context='text'}"></i>
+  ${model.label @ context='text'}
+</div>

@@ -1,0 +1,17 @@
+<div class="custom-dialog">
+  <button class="dialog-trigger">Open Dialog</button>
+  <div class="dialog-content" hidden>
+    <h2>${dialogModel.title}</h2>
+    <p>${dialogModel.description}</p>
+    <button class="dialog-close">Close</button>
+  </div>
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const trigger = document.querySelector(".dialog-trigger");
+    const dialog = document.querySelector(".dialog-content");
+    const close = document.querySelector(".dialog-close");
+    trigger.addEventListener("click", () => dialog.hidden = false);
+    close.addEventListener("click", () => dialog.hidden = true);
+  });
+</script>

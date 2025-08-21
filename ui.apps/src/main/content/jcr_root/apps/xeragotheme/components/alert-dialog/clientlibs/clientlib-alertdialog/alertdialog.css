@@ -1,0 +1,4 @@
+.xg-ad-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.6);display:none;}
+.xg-ad-overlay.is-open{display:block;}
+.xg-ad-content{background:#fff;padding:20px;max-width:400px;margin:10% auto;display:none;}
+.xg-ad-content.open-init{display:block;}

@@ -1,0 +1,16 @@
+<div class="xg-ad-overlay ${model.openOnLoad ? 'is-open' : ''}" data-dialog-overlay="${model.id}" hidden></div>
+<section id="${model.id}"
+         role="dialog"
+         aria-modal="true"
+         class="xg-ad-content ${model.openOnLoad ? 'open-init' : ''}"
+         data-dialog-content="${model.id}"
+         hidden>
+  <header class="xg-ad-header">
+    <h2 class="xg-ad-title">${model.title}</h2>
+    <p class="xg-ad-description">${model.description}</p>
+  </header>
+  <footer class="xg-ad-footer">
+    <button type="button" class="xg-ad-cancel" data-dialog-cancel="${model.id}">${model.cancelLabel}</button>
+    <a href="${model.actionLink}" class="xg-ad-action" data-dialog-action="${model.id}">${model.actionLabel}</a>
+  </footer>
+</section>

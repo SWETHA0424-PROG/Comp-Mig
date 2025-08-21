@@ -1,0 +1,11 @@
+.cmp-avatar{display:flex;align-items:center;justify-content:center;overflow:hidden;background:#e5e7eb;color:#111827;user-select:none}
+.cmp-avatar.circle{border-radius:9999px}
+.cmp-avatar.rounded{border-radius:12px}
+.cmp-avatar.square{border-radius:0}
+.cmp-avatar.sm{width:32px;height:32px;font-size:12px}
+.cmp-avatar.md{width:48px;height:48px;font-size:14px}
+.cmp-avatar.lg{width:64px;height:64px;font-size:16px}
+.cmp-avatar.ring{box-shadow:0 0 0 2px #fff, 0 0 0 4px rgba(0,0,0,.08)}
+.cmp-avatar.grayscale .cmp-avatar__image{filter:grayscale(1)}
+.cmp-avatar__image{width:100%;height:100%;object-fit:cover;display:block}
+.cmp-avatar__fallback{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-weight:600}

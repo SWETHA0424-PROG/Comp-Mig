@@ -1,0 +1,34 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.badge-default {
+  background: #f3f4f6;
+  color: #111;
+}
+
+.badge-secondary {
+  background: #e0e7ff;
+  color: #1e3a8a;
+}
+
+.badge-destructive {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-outline {
+  border: 1px solid #d1d5db;
+  background: transparent;
+  color: #374151;
+}
+
+.badge i {
+  font-size: 16px;
+}
